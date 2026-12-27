@@ -1,0 +1,20 @@
+:root { --bg:#141414; --card:#1F1F1F; --tekst:#CFCFCF; --mute:#8E95A3; --dim:#5E636D; }
+* { box-sizing:border-box; margin:0; }
+body { background:var(--bg); color:var(--tekst); font:16px/1.6 Inter, system-ui, -apple-system, sans-serif; -webkit-font-smoothing:antialiased; }
+main { max-width:680px; margin:0 auto; padding:72px 20px 96px; }
+h1 { font:700 34px/1.2 Montserrat, Inter, system-ui, sans-serif; letter-spacing:-0.5px; }
+h2 { font:600 18px/1.4 Inter, system-ui, sans-serif; margin:40px 0 10px; }
+p, li { color:var(--mute); }
+p + p { margin-top:12px; }
+ul { padding-left:20px; margin-top:8px; }
+li + li { margin-top:6px; }
+strong { color:var(--tekst); font-weight:500; }
+a { color:var(--tekst); }
+.under { margin-top:12px; font-size:18px; }
+.kort { background:var(--card); border-radius:12px; padding:20px; margin-top:32px; }
+.kort + .kort { margin-top:8px; }
+.kort h2 { margin:0 0 4px; font-size:16px; }
+.kort p { font-size:14px; }
+.dato { color:var(--dim); font-size:14px; margin-top:8px; }
+footer { margin-top:56px; font-size:14px; color:var(--dim); }
+footer a { color:var(--mute); }
